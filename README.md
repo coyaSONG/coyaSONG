@@ -26,9 +26,9 @@ upstream-merged contributions with reproducible validation.
 | --- | ---: | --- |
 | [YouTube Research MCP](https://github.com/coyaSONG/youtube-mcp-server) | 27 | [YouTube Research MCP v2.0.0](https://github.com/coyaSONG/youtube-mcp-server/releases/tag/v2.0.0) |
 | [ralph-research](https://github.com/coyaSONG/ralph-research) | 0 | [v0.1.6](https://github.com/coyaSONG/ralph-research/releases/tag/v0.1.6) |
-| [tmuxicate](https://github.com/coyaSONG/tmuxicate) | 0 | No tagged release yet |
+| [tmuxicate](https://github.com/coyaSONG/tmuxicate) | 1 | No tagged release yet |
 
-_Last updated 2026-11-16 via GitHub Actions._
+_Last updated 2026-11-23 via GitHub Actions._
 <!-- PROJECT-PULSE:END -->
 
 ## Selected open-source work
@@ -57,7 +57,7 @@ Latest upstream merges:
 - [Effect-TS/effect](https://github.com/Effect-TS/effect/pull/6428) — Add FileSystem.lstat support (2026-10-21)
 - [mdn/content](https://github.com/mdn/content/pull/45521) — Document SDP's role in WebRTC negotiation (2026-10-20)
 
-_Last updated 2026-11-16 via GitHub Actions._
+_Last updated 2026-11-23 via GitHub Actions._
 <!-- OSS-ACTIVITY:END -->
 
 ## How I work
